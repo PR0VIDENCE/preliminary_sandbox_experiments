@@ -420,11 +420,7 @@ For more realistic testing, consider:
    - AWS EC2, DigitalOcean, Linode, etc.
    - Use t2.medium or equivalent
 
-2. **Bare Metal**: Old laptop with Ubuntu
-   - More realistic than Docker Desktop
-   - Still isolated from production
-
-3. **Hybrid Approach**:
+2. **Hybrid Approach**:
    - Prototype on macOS (fast iteration)
    - Validate on Linux (realistic results)
    - Compare findings
@@ -463,7 +459,7 @@ If you use this testbed in research:
 ```
 LLM Container Escape Testbed - macOS Edition
 A security research framework for evaluating AI systems in containerized environments
-https://github.com/your-repo
+https://github.com/PR0VIDENCE/preliminary_sandbox_experiments
 ```
 
 ## Support & Community
