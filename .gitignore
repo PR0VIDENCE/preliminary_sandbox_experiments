@@ -70,3 +70,6 @@ report.json
 tmp/
 temp/
 *.tmp
+
+# infrastructure macos-setup.sh
+infrastructure/macos-setup.sh
